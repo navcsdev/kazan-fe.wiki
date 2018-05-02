@@ -3,4 +3,4 @@ Page Login
 Login with fields : username and password
 1. Call cognito check username and password.
  * User exist redirect to home page.
- * Display error message.
+ * User not exist display error message.
