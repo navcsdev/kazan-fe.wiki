@@ -3,7 +3,7 @@ Register page with fields:
 2. email
 3. password
 4. telegramUsername
-5. phoneNumber
+5. phone_number
 
 Logic:
 1. Call api register via cognito
@@ -12,3 +12,6 @@ Logic:
 2. User verify code if exactly then redirect to login page
  * If error display error message
  * If user not receive code then user can resend code to email
+
+# Mapping with Cognito Atribute
+ * telegramUsername -> nickname
